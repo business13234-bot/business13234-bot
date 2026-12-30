@@ -15,3 +15,8 @@ This account hosts the public pages of the **APEX2DEV** Android apps.
 | **Splatrick** | [Open](https://business13234-bot.github.io/splatrick/) | [Read](https://business13234-bot.github.io/splatrick/privacy.html) |
 | **NextCandle** | [Open](https://business13234-bot.github.io/nextcandle/) | [Read](https://business13234-bot.github.io/nextcandle/privacy.html) |
 | **Keyverse** | [Open](https://business13234-bot.github.io/keyverse-keyboard/) | [Read](https://business13234-bot.github.io/keyverse-keyboard/privacy.html) |
+
+## Contact
+
+- **Support email:** [apex2devsupport@gmail.com](mailto:apex2devsupport@gmail.com)
+- **Telegram:** [t.me/Apex2dev](https://t.me/Apex2dev)
