@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://t.me/Apex2dev"><img alt="Join APEX2DEV on Telegram" src="https://img.shields.io/badge/Telegram-Apex2dev-7A14FF?style=for-the-badge&logo=telegram&logoColor=white&labelColor=16101F"></a>
-  <a href="https://github.com/bfcrakib"><img alt="APEX2DEV main GitHub profile" src="https://img.shields.io/badge/GitHub-Main%20profile-7A14FF?style=for-the-badge&logo=github&logoColor=white&labelColor=16101F"></a>
+  <a href="https://github.com/apex2-dev"><img alt="APEX2DEV main GitHub profile" src="https://img.shields.io/badge/GitHub-Main%20profile-7A14FF?style=for-the-badge&logo=github&logoColor=white&labelColor=16101F"></a>
 </p>
 
 ## App websites
